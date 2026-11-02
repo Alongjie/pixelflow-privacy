@@ -1,4 +1,4 @@
-# PixelFlow 隐私政策
+# 像素律动 隐私政策
 
 https://alongjie.github.io/pixelflow-privacy/
 
